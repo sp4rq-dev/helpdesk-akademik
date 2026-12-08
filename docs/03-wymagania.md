@@ -111,4 +111,16 @@ Jako użytkownik chcę logować się kontem z uczelni, żeby nie zakładać nowe
 
 ## Wymagania niefunkcjonalne
 
-TODO
+| ID | Kategoria | Wymaganie |
+|---|---|---|
+| NFR-01 | Wydajność | Odpowiedź asystenta na czacie pojawia się w ciągu 5 s (dla 95% pytań). Pozostałe akcje w aplikacji poniżej 1 s. |
+| NFR-02 | Wydajność | System obsługuje co najmniej 100 zalogowanych użytkowników jednocześnie. |
+| NFR-03 | Dostępność | Aplikacja działa 24/7, dopuszczalna niedostępność do 1% w miesiącu. Alarm o awarii krytycznej musi działać także w nocy. |
+| NFR-04 | Niezawodność | Gdy API modelu językowego nie działa, mieszkaniec dalej może zgłosić usterkę zwykłym formularzem. |
+| NFR-05 | Bezpieczeństwo | Logowanie tylko przez SSO uczelni, cała komunikacja po HTTPS. Każda rola widzi tylko to, do czego ma uprawnienia. |
+| NFR-06 | RODO | Do modelu językowego nie wysyłamy imienia, nazwiska ani numeru indeksu, tylko treść sprawy. Historia czatów jest usuwana po 12 miesiącach. |
+| NFR-07 | Użyteczność | Aplikacja działa na telefonie (od szerokości 360 px). Zgłoszenie usterki nie powinno zająć więcej niż 2 minuty. |
+| NFR-08 | Dostępność cyfrowa | Interfejs zgodny z WCAG 2.1 na poziomie AA (kontrast, obsługa klawiaturą, opisy dla czytników ekranu). |
+| NFR-09 | Jakość odpowiedzi AI | Asystent odpowiada tylko na podstawie regulaminu/FAQ i podaje źródło. Jeśli nie znajdzie odpowiedzi, nie zgaduje. |
+| NFR-10 | Utrzymanie | Całość uruchamia się jednym poleceniem (docker compose up). Kopia zapasowa bazy robiona codziennie. |
+| NFR-11 | Język | Interfejs po polsku, asystent odpowiada także po angielsku. |
