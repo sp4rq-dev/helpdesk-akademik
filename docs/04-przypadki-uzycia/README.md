@@ -58,3 +58,22 @@ Poniżej opis dwóch najważniejszych przypadków.
 - 5a. Zgłoszenie jest niezasadne (np. nie dotyczy akademika) - pracownik odrzuca je i wpisuje powód.
   System ustawia status „odrzucone” i wysyła powód mieszkańcowi.
 - 2a. Brakuje informacji - pracownik dopisuje pytanie do mieszkańca, zgłoszenie czeka na odpowiedź.
+
+---
+ 
+## UC3: Obsłuż eskalację
+ 
+**Aktor główny:** Kierownik akademika
+**Warunki początkowe:** minął termin realizacji zgłoszenia, a konserwator nie zgłosił zakończenia prac. System zmienił status na „eskalowane”.
+**Warunki końcowe:** zgłoszenie ma nowego wykonawcę i/lub nowy termin i wraca do realizacji.
+ 
+**Scenariusz główny:**
+1. Kierownik dostaje powiadomienie o eskalacji.
+2. Otwiera zgłoszenie i widzi historię: kto miał je zrobić, jaki był termin, notatki konserwatora.
+3. Wybiera innego konserwatora albo zostawia tego samego.
+4. Ustawia nowy termin i ewentualnie zmienia priorytet.
+5. System zapisuje zmiany, ustawia status „przydzielone” i powiadamia konserwatora oraz mieszkańca.
+ 
+**Scenariusze alternatywne:**
+- 2a. Z notatki wynika, że konserwator czeka na części - kierownik tylko przesuwa termin, bez zmiany wykonawcy.
+- 3a. Naprawa wymaga firmy zewnętrznej - kierownik oznacza to w zgłoszeniu i ustawia dłuższy termin.
