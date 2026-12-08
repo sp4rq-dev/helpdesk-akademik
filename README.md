@@ -7,6 +7,8 @@ zgłoszenia, kiedy trzeba, żeby ktoś przyszedł coś naprawić.
 ## Skład zespołu
 
 - Daniel Pilch
+- Jakub Karpio
+- Łukasz Lizak
 
 ## Dokumentacja
 
