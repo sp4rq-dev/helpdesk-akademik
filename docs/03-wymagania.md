@@ -56,7 +56,7 @@ Jako mieszkaniec z Erasmusa chcę pisać z asystentem po angielsku.
 
 **US-09 Weryfikacja zgłoszenia (M)**
 Jako recepcja chcę przejrzeć nowe zgłoszenie i przyjąć je albo odrzucić, żeby konserwatorzy nie dostawali śmieciowych zgłoszeń.
-- widzę nowe zgłoszenia posortowane po priorytecie
+- widzę nowe zgłoszenia posortowane po priorytecie i dacie
 - mogę poprawić kategorię i priorytet nadane przez asystenta
 - przy odrzuceniu muszę wpisać powód, mieszkaniec go dostaje
 - system pokazuje możliwe duplikaty (to samo miejsce i kategoria w ostatnim tygodniu)
